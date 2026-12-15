@@ -1,1 +1,2 @@
-versie=0
+versie=2.1.348.1300
+url=https://github.com/Martijn-Bongiovanni/spoor-updates/releases/download/v2.1.348.1300/Spoor-installeren-2.1.348.1300.exe
